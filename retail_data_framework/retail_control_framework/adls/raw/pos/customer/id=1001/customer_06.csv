@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,city,loyalty_tier,loyalty_points,signup_date,updated_at
+C00022,Kiran,Roy,customer00022@example.test,Delhi,BRONZE,550,2025-01-23,2026-12-19T06:00:00Z
+C00023,Tara,Bose,customer00023@example.test,Coimbatore,SILVER,575,2025-01-24,2026-12-19T06:00:00Z
+C00024,Vikram,Patel,customer00024@example.test,Kochi,GOLD,600,2025-01-25,2026-12-19T06:00:00Z
+C00025,Asha,Rao,customer00025@example.test,Chennai,BRONZE,625,2025-01-26,2026-12-19T06:00:00Z
+C00018,Ravi,Das,customer00018@example.test,Bengaluru,GOLD,450,2025-01-19,2026-12-19T06:00:00Z
