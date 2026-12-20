@@ -48,3 +48,28 @@ POS 1001 first load -> 42. PDI 1001 first load -> 3. Rerun POS 1001 -> 42 POS an
 DELETE and APPEND are separate Delta transactions. If APPEND fails, that source/ID can be temporarily absent until rerun. Invalid data fails before target deletion. On unknown write outcomes, retain the lock for administrator review; do not automatically clear a potentially active writer. If one table fails in a multi-table run, earlier successful tables remain committed.
 
 Run python -m unittest discover -s tests -v locally. Actual Spark, ADLS, live concurrency and deployment must be verified on Databricks before production. Test different sources sharing an ID, simultaneous same-source/ID requests, failed schema, interrupted writes, and source-specific reloads.
+
+The below is the folder structure:
+notebook_load.ipynb
+
+src/
+├── __init__.py
+├── main.py
+├── models.py
+├── discovery.py
+├── batch_lock.py
+├── control_metadata.py
+├── control_cleanup.py
+├── reader.py
+├── writer.py
+├── retry.py
+├── schema/
+│   ├── __init__.py
+│   ├── schema.py
+│   └── schema_registry.py
+├── task/
+│   ├── __init__.py
+│   └── task.py
+└── transforms/
+    ├── __init__.py
+    └── transform.py
